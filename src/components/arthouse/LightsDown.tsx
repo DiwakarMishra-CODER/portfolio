@@ -24,7 +24,7 @@ const AH = PROJECTS.find((p) => p.id === "arthouse")!;
 
 export default function LightsDown() {
   return (
-    <section className={`ld ${serif.variable} ${label.variable}`} aria-label="The lights go down for Arthouse Atlas">
+    <section className={`ld ${serif.variable} ${label.variable}`} aria-label="The lights go down for Arthouse Atlas" data-nav-dark>
       <div className="ld-stage" data-host-lane>
         <div className="ld-stars" aria-hidden="true">
           {STARS.map(([x, y], k) => (

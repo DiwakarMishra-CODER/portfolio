@@ -25,7 +25,7 @@ const STEPS = [0, 1, 2, 3, 4].flatMap((i) => {
  */
 export default function LightsUp() {
   return (
-    <section className={`lu ${label.variable}`} data-lightsup aria-label="The house lights come up">
+    <section className={`lu ${label.variable}`} data-lightsup data-nav-dark aria-label="The house lights come up">
       <div className="lu-stage" aria-hidden="true">
         <div className="lu-warm" />
         {SCONCES.map(([x, k]) => (
