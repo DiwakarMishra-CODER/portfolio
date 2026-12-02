@@ -19,8 +19,15 @@ export const AVAILABLE = "Open to internships · frontend, backend, full‑stack
 export const LOOKING = { ask: "Looking for a software engineering internship.", detail: "Frontend, backend or full‑stack. Remote or in Delhi NCR. I can start now." };
 export const STUDY = "B.Tech CSE (AI) at MAIT, Delhi. Class of 2028.";
 
-// The hero's floor plaques (CodeX is on the résumé, not the page: owner's call).
+// The hero's floor plaques (CodeX is off both the page and the résumé: owner's call).
 export const STATS = [
+  {
+    label: "Global AI Hackathon 2026",
+    value: "3rd place",
+    unit: "",
+    note: "Bifrost (Maxim AI) track · 1,700+ teams",
+    href: "https://github.com/Rahulkumar0407/StillMark",
+  },
   { label: "CGPA", value: "9.43", unit: "/ 10", note: "B.Tech CSE (AI)", href: null },
   {
     label: "LeetCode",
